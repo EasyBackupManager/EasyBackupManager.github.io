@@ -1,16 +1,16 @@
 {
-  "version": "0.8.0",
-  "tag": "0.8.0",
-  "released_at": "2026-10-08",
+  "version": "0.11.1",
+  "tag": "0.11.1",
+  "released_at": "2026-12-18",
   "repo_base_url": "https://github.com/EasyBackupManager/EasyBackupManager.github.io/",
   "files": {
     "windows": {
       "name": "EbmSetup.exe",
-      "sha256": "db552812c28c397ac6ce4f8e7131ee7dff39352509a6908c04611daa690d6603"
+      "sha256": "6591f6ed5d416080c97c47a7bec62422f08ad612375d07cd051491fa8bc651a6"
     },
     "linux": {
       "name": "EasyBackupManager.AppImage",
-      "sha256": "972aacd4a32322386c0e2b164fe0dbb8aa8c9b49e4e90268beb5f3c400677e09"
+      "sha256": "b3734a7ab236a50b8b54841b717c79d8f67a529eb8ab29ad827a35067ec88802"
     }
   }
 }

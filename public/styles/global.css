@@ -134,8 +134,63 @@ a:hover { text-decoration: underline; }
   padding: var(--space-2xl) 0 var(--space-xl);
 }
 .hero-logo { width: 96px; height: 96px; margin: 0 auto var(--space-lg); border-radius: 16px; }
-.hero h1 { font-size: 2.25rem; font-weight: 800; margin-bottom: var(--space-md); line-height: 1.2; }
+.hero h1, .hero h2 { font-size: 2.25rem; font-weight: 800; margin-bottom: var(--space-md); line-height: 1.2; }
 .hero p { font-size: 1.15rem; color: var(--color-muted); max-width: 540px; margin: 0 auto var(--space-lg); }
+
+/* --- Migration / rebrand notice --- */
+.migration-banner {
+  text-align: center;
+  padding: clamp(3.25rem, 8vw, 5.75rem) 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--color-accent) 14%, transparent), transparent 72%),
+    var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+.migration-content { max-width: 780px; }
+.migration-kicker {
+  display: inline-block;
+  margin-bottom: var(--space-md);
+  padding: 0.3rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
+  border-radius: 999px;
+  color: var(--color-accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.migration-banner h1 {
+  margin-bottom: var(--space-md);
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.migration-copy {
+  max-width: 620px;
+  margin: 0 auto var(--space-lg);
+  color: var(--color-muted);
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+}
+.migration-copy strong { color: var(--color-text); }
+.migration-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+.migration-cta { font-size: 1rem; padding: 0.8rem 1.5rem; }
+.migration-secondary {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.migration-secondary:hover { color: var(--color-text); }
+.migration-banner a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+}
 
 /* --- Buttons --- */
 .btn {
@@ -754,7 +809,7 @@ code {
 
 /* --- Responsive --- */
 @media (max-width: 640px) {
-  .hero h1 { font-size: 1.6rem; }
+  .hero h1, .hero h2 { font-size: 1.6rem; }
   .section-title { font-size: 1.4rem; }
   .header-inner { flex-direction: column; gap: var(--space-sm); }
   .main-nav { gap: var(--space-md); }

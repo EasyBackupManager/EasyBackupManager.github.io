@@ -127,10 +127,23 @@ try {
 
   <!-- ===== MAIN CONTENT (logged in or auth disabled) ===== -->
   <div id="main-content" style={`display:${AUTH_ENABLED ? 'none' : 'block'};`}>
+  <!-- ===== REBRAND NOTICE ===== -->
+  <section class="migration-banner" aria-labelledby="migration-title">
+    <div class="container migration-content">
+      <p class="migration-kicker">A new chapter</p>
+      <h1 id="migration-title">We've moved and rebranded</h1>
+      <p class="migration-copy">EasyBackupManager is now <strong>YuzuBack</strong>. Visit our new website to see where we're headed.</p>
+      <div class="migration-actions">
+        <a href="https://yuzuback.com" class="btn btn-primary migration-cta">Visit YuzuBack <span aria-hidden="true">&rarr;</span></a>
+        <a href="#easybackupmanager-overview" class="migration-secondary">Still looking for EasyBackupManager?</a>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== 1. HERO ===== -->
-  <section class="hero container">
+  <section class="hero container" id="easybackupmanager-overview">
     <img src="/images/logo.svg" alt="EasyBackupManager logo" class="hero-logo" width="96" height="96" />
-    <h1>Set-and-forget backups,<br />with reliable restore</h1>
+    <h2>Set-and-forget backups,<br />with reliable restore</h2>
     <p>EasyBackupManager (EBM) wraps the power of <strong>restic</strong> in a clean desktop GUI for <strong>Windows</strong> and <strong>Linux</strong>. EasyBackupManager is Free Software.</p>
     <p class="hero-badges" style="margin-top:var(--space-md);">
       <span class="badge">Free</span>
