@@ -2,10 +2,40 @@
   "repo_base_url": "https://github.com/EasyBackupManager/EasyBackupManager.github.io/",
   "entries": [
     {
+      "version": "0.11.6",
+      "tag": "0.11.6",
+      "released_at": "2026-12-23",
+      "summary": "Current stable release.",
+      "files": {
+        "windows": {
+          "name": "EbmSetup.exe",
+          "sha256": "9bd2c75857aca8e1ce1f9b900757f3d760e2a2742e6cfa01e08933740036cabf"
+        },
+        "linux": {
+          "name": "EasyBackupManager.AppImage",
+          "sha256": "78d44e9c05d286d9cd26aa27868a427b2a8b625f06dd623597aeb74340314e58"
+        }
+      },
+      "changes": {
+        "added": [
+          "### Added\n- Added convenient ways to support YuzuBack's independent\n  development through the main window, About dialog,\n  and Preferences.\n\n### Improvements\n- Redesigned the update notification dialog with a modern, compact layout consistent with YuzuBack's interface.\n- Improved the presentation of current version, latest version, and release date information.\n- Added a direct link to the online changelog, allowing users to review release notes before installing an update.\n\n### About Dialog Improvements\n- Improved commit age calculation across Linux and Windows.\n- Fixed misleading zero-second commit age displays caused by system clock discrepancies.\n- Added clearer reporting when build timestamps are invalid or the system clock is inaccurate.\n\n\n### Backup Reliability and Accuracy Improvements\n- **Fixed duplicate snapshots:** Retrying a backup with elevated permissions after encountering file access errors no longer leaves unnecessary incomplete snapshots when cleanup succeeds.\n- **Improved backup safety:** Incomplete snapshots are preserved if a backup retry fails or is cancelled, keeping recoverable data available.\n- **Corrected backup statistics:** Added, modified, and removed files and data sizes are now reported more accurately.\n- **Improved privilege elevation:** Reduced unnecessary authentication prompts during backup operations.\n- **Enhanced error reporting:** Clearer warnings and detailed logs when incomplete snapshot cleanup cannot be completed.\n\nThese improvements make backup operations more reliable, particularly when backing up folders containing files with restricted access permissions.\n\n### Profile editing\n- Applying or saving profile changes no longer checks the repository password when the password field is unchanged.\n- Changing the password updates both the saved profile and the repository.\n- Simplified the save flow by removing the unnecessary password validation step.\n\n### Logging improvements\n- Logging now begins earlier during startup, helping capture startup issues.\n- New installations use **Trace** logging by default and save the log beside the application config file.\n- Existing log location and severity preferences carry over automatically.\n- The command-line tool now uses the logging settings from the config file you provide."
+        ],
+        "changed": [
+          ""
+        ],
+        "fixed": [
+          ""
+        ],
+        "security": [
+          ""
+        ]
+      }
+    },
+    {
       "version": "0.11.1",
       "tag": "0.11.1",
       "released_at": "2026-12-18",
-      "summary": "Current stable release.",
+      "summary": "",
       "files": {
         "windows": {
           "name": "EbmSetup.exe",
